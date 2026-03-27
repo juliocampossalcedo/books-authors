@@ -1,0 +1,22 @@
+generator client {
+    provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Autor {
+  id       Int     @id
+  nombres  String
+  libros   Libro[]
+}
+
+model Libro {
+  id          Int    @id
+  titulo      String
+  descripcion String
+  autor_id    Int
+  autor       Autor  @relation(fields: [autor_id], references: [id])
+}

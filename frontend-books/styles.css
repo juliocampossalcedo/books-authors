@@ -1,0 +1,164 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #404040;
+  background: #f2f2f7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f2f2f7;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 48px 20px;
+}
+
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.hero-title {
+  margin: 0;
+  color: #f04f5f;
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.search-input {
+  width: 280px;
+  padding: 14px 16px;
+  border: 1px solid #dfdfdf;
+  border-radius: 4px;
+  background: #ffffff;
+  color: #7a7a7a;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: #c8c8c8;
+}
+
+.books-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.book-card {
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 22px 18px 18px;
+}
+
+.book-card__top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.book-title {
+  margin: 0 0 16px;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #4f4f4f;
+  text-transform: uppercase;
+}
+
+.book-author {
+  margin: 0 0 18px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #3f3f3f;
+}
+
+.author-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: #ebf9e6;
+  color: #9ac28f;
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+}
+
+.book-description {
+  margin: 0 0 14px;
+  color: #7d7d7d;
+  line-height: 1.75;
+  font-size: 1.05rem;
+}
+
+.book-card__actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.show-book-button {
+  background: transparent;
+  border: none;
+  color: #b1b2d8;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.status-message,
+.empty-state {
+  font-size: 1rem;
+  color: #5f5f5f;
+}
+
+.error-message {
+  color: #b00020;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-title {
+    font-size: 2.3rem;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+
+  .book-card__top {
+    flex-direction: column;
+  }
+
+  .book-title {
+    font-size: 1.35rem;
+  }
+
+  .book-author {
+    font-size: 1.15rem;
+  }
+}
